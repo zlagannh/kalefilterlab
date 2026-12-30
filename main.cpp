@@ -6,9 +6,7 @@ extern "C" void cedar_thicket();
 extern "C" void subtle_thorn();
 
 static void run_ops() {
-    count_three_sum_zero();
     sum_triangular_reciprocals();
-    compute_triangle_centroid();
 }
 
 int main() {
