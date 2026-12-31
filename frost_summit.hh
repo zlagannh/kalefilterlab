@@ -4,8 +4,6 @@
 #include <string>
 #include <vector>
 
-void count_three_sum_zero();
 void sum_triangular_reciprocals();
-void compute_triangle_centroid();
 
 #endif
